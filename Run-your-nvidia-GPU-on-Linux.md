@@ -32,7 +32,7 @@ suivre [ces instructions](https://gitlab.heverett.com/peatwhee/developpement/-/b
 Dans l'environnement `conda` ajouter tensorflow ET tensorflow-gpu des versions appropriées.
 
 6. Test jupyter-notebook  
-![image](uploads/aca88e6af378b0d60b0bb7ef943fdaf4/image.png)
+![image](https://github.com/Pernesque/Tutos/assets/71657639/953e756f-b39c-405d-b884-371868b66c44)
 ```
 import tensorflow as tf  
 physical_devices = tf.config.list_physical_devices()  
