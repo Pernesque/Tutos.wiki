@@ -71,4 +71,4 @@ Access to Kubernetes Dashboard:
 - [ ] `minikube kubectl -- -n kubernetes-dashboard get secret`
 - [ ] `minikube kubectl -- -n kubernetes-dashboard describe secrets kubernetes-dashboard-token-********`
 
-![image](uploads/eb4d003bae3171d1727565f0e2c88f79/image.png)](https://gitlab.heverett.com/peatwhee/developpement/-/wikis/uploads/eb4d003bae3171d1727565f0e2c88f79/image.png)
+[![image](uploads/eb4d003bae3171d1727565f0e2c88f79/image.png)](https://gitlab.heverett.com/peatwhee/developpement/-/wikis/uploads/eb4d003bae3171d1727565f0e2c88f79/image.png)
