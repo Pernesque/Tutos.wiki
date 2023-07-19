@@ -7,9 +7,9 @@
 - `gcc`et `g++`,  
 puis remonter l'arbre pour l'installation.
 
-![image](uploads/9b240b3cb123fbe495e11f1c875bd2d5/image.png)  
+![image](https://github.com/Pernesque/Tutos/assets/71657639/1d05f61b-a429-4874-b544-155cd19b3d22)  
 [source](https://www.tensorflow.org/install/source?hl=fr#gpu)  
-![image](uploads/5fbeefe362bae0a0296d34a89c0c1fcb/image.png)  
+![image](https://github.com/Pernesque/Tutos/assets/71657639/32654c87-ccf6-4c38-ad95-d7394bc6134c)
 [source](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html)
 
 2. Version de `gcc` et `g++`  
